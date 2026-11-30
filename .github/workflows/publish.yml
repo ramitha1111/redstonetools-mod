@@ -21,6 +21,7 @@ permissions:
 jobs:
     build:
         runs-on: ubuntu-22.04
+        timeout-minutes: 15
         container:
             image: mcr.microsoft.com/openjdk/jdk:25-ubuntu
             options: --user root
